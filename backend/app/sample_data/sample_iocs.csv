@@ -1,0 +1,4 @@
+ioc_id,type,value,source,first_seen,last_seen,severity,status,related_domain,description
+IOC001,IP,192.168.1.101,leaksite,2025-10-20T12:45:00Z,2025-10-21T09:12:00Z,High,Active,badexample.com,IP linked to leaked DB discussion
+IOC002,Domain,badexample.com,pastebin,2025-10-19T08:30:00Z,2025-10-21T10:00:00Z,Medium,Active,,Domain appeared in leaked credentials
+IOC003,Email,user@example.com,forum,2025-10-22T06:30:00Z,2025-10-22T06:30:00Z,Low,Inactive,,Leaked in ransomware post

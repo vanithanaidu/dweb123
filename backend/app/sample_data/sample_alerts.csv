@@ -1,0 +1,4 @@
+alert_id,title,description,severity,category,related_ioc,source,created_at,status
+ALERT001,New IOC Detected: badexample.com,Domain found in dark web dump mentioning your org.,Critical,Credential Leak,badexample.com,leaksite,2025-10-21T14:30:00Z,Open
+ALERT002,IP flagged on ransomware forum,IP 192.168.1.101 seen in multiple ransomware posts,High,Infrastructure Threat,192.168.1.101,forum,2025-10-21T15:20:00Z,Investigating
+ALERT003,Leaked credentials detected,Credentials involving example.com found on pastebin,Medium,Credential Leak,user@example.com,pastebin,2025-10-22T09:00:00Z,Closed

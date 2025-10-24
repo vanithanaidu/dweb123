@@ -1,0 +1,4 @@
+source,content,url
+pastebin,"Found dump: user@example.com password: Pa$$w0rd Hash: d41d8cd98f00b204e9800998ecf8427e",http://example.com/1
+leaksite,"Leaked DB mentions domain badexample.com and ip 192.168.1.101",http://example.com/2
+forum,"Ransom note: corp.com contact leak@example.org hash: e3b0c44298fc1c149afbf4c8996fb924",http://example.com/3
